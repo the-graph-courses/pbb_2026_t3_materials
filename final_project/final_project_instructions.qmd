@@ -25,7 +25,9 @@ If you are not sure whether this applies to you, this usually means students on 
 | Date | Activity |
 |------|----------|
 | Nov 30 | Final project introduced |
-| Dec 7 | **Checkpoint day**: present at least one page of your dashboard; get feedback and help |
+| Dec 7 | **Checkpoint presentations**: present at least one page of your dashboard; get feedback and help |
+| Dec 14 | Optional final project assistance |
+| Dec 20 | **Final project deadline** |
 
 ## Checkpoint & Feedback Session (Dec 7)
 
@@ -73,6 +75,8 @@ We recommend covering:
 3. **Next steps**: What you still plan to add before final submission
 
 ## Submission Instructions
+
+Submit by **Dec 20**.
 
 1. **Upload your Quarto file** (`.qmd`) to the submission page.
 2. **Provide a link** to the deployed dashboard on GitHub Pages.
