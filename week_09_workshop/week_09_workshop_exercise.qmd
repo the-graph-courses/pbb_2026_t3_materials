@@ -12,7 +12,6 @@ In this workshop, you'll learn how to clean and analyze HIV and AIDS data across
 ```{python}
 # Load libraries
 import pandas as pd
-import country_converter as coco
 import plotly.express as px
 ```
 
@@ -204,7 +203,7 @@ Plot their prevalence rates over time, using a line graph.
 
 For this challenge, you should:
 
-1. **Add Regional Information:** Use the `country_converter` package to get regional (continent) information for each country.
+1. **Add Regional Information:** Import *data/country_continents.csv*, which lists the continent for each `country_code`, and join it to your data with `pd.merge()`.
 2. **Identify Highest Prevalence Rates per Continent:** Find the countries with the highest prevalence rate in 2011 for each continent.
 3. **Create a Bar Chart:** Make a bar chart comparing the 2011 prevalence rates of these countries.
 
